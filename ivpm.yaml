@@ -18,7 +18,7 @@ package:
   - name: default-dev
     deps:
     - name: pssparser
-      url: https://github.com/psstools/pssparser.git
+      src: pypi
 
   - name: default
     deps: []
