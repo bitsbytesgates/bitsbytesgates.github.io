@@ -165,7 +165,7 @@ seriesOrder: 1
 
 Established series names: `SoC Integration Testing`, `Python Verification Stimulus and Coverage`,
 `PSS Fundamentals`, `Chisel Sharpening`, `FWRISC`, `DVKit`, `PythonUVM`, `Py-HPI`,
-`System-Level Verification`, `Re-Evaluating EDA DSLs`.
+`System-Level Verification`, `Re-Evaluating EDA DSLs`, `dv-solve in Verilator`.
 
 ---
 
